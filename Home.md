@@ -11,13 +11,14 @@ Here's the goal for generating a simple plot:
 ```html
 <!doctype html>
 <title>the littlest plot</title>
+<div id="main"></div>
 <script src="subplot.js"></script>
 <script src="histogram.js"></script>
 <script src="scatter.js"></script>
 <script>
-subplot.init([1,2]);
-histogram.init('data1.json', subplot.frames[0])
-scatter.init('data2.json', subplot.frames[1])
+subplot = d3.select("#main").call(Subplot.init([1,2]));
+Histogram.init('data1.json', subplot.frames[0])
+Scatter.init('data2.json', subplot.frames[1])
 </script>
 ```
 
