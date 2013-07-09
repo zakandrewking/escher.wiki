@@ -3,15 +3,15 @@
     + [vega](http://trifacta.github.io/vega/)
     + [vincent](https://github.com/wrobstory/vincent)
     + [d3.chart](http://misoproject.com/d3-chart/)
-
+    + [Raphaël](http://raphaeljs.com/)
 + Canvas
     + [cystoscape.js](http://cytoscape.github.io/cytoscape.js/)
     + [Fabric.js](http://fabricjs.com/)
     + [jsPlumb](http://jsplumbtoolkit.com/)
-
 + Python
     + [d3py](https://github.com/mikedewar/d3py)
-
++ Other interesting projects
+    + [CircuitLab](https://www.circuitlab.com/)
 + Visualization (list from [dypsilon](https://github.com/dypsilon/frontend-dev-bookmarks))
     + [Photon](https://github.com/thomasxiii/photon)
     + [CSS3 shapes](http://www.css3shapes.com/)
