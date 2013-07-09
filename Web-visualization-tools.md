@@ -4,6 +4,7 @@
     + [vincent](https://github.com/wrobstory/vincent)
     + [d3.chart](http://misoproject.com/d3-chart/)
     + [Raphaël](http://raphaeljs.com/)
+    + [Highcharts](http://www.highcharts.com/)
 + Canvas
     + [cystoscape.js](http://cytoscape.github.io/cytoscape.js/)
     + [Fabric.js](http://fabricjs.com/)
