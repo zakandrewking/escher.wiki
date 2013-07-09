@@ -12,6 +12,7 @@
 + Python
     + [d3py](https://github.com/mikedewar/d3py)
 + Other interesting projects
+    + [plot.ly](https://plot.ly/)
     + [CircuitLab](https://www.circuitlab.com/)
 + Visualization (list from [dypsilon](https://github.com/dypsilon/frontend-dev-bookmarks))
     + [Photon](https://github.com/thomasxiii/photon)
