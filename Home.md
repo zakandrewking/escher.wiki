@@ -8,7 +8,7 @@ This is a work in progress, and any input or help is appreciated. Feel free to m
 
 ## Documentation
 
-* [metabolic map](metabolic-map)
+* [metabolic map](https://github.com/zakandrewking/visbio/wiki/metabolic-map)
 
 ## Inspiration
 
