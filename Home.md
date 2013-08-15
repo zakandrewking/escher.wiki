@@ -2,25 +2,13 @@ Welcome to the visbio wiki!
 
 ## The vision for visbio
 
+Visbio was made to solve a specific problem:  In systems biology, datasets are too large for traditional visualization. Each data mining excursion would benefit from a slightly different visualization approach. In the past couple years, with the advent of simple, modularized, web-based visualizaiton tools, it has become possible to design specific and interactive visualizations for any set of data. The goal of this project is to collect a set of such interactive plots, maps, graphs, dashboards, and images. 
 
-1. each plot can be shared as a standalone webpage
-2. simple, cross-platform servers to support selection and layering of data in the browser
-3. 
+This is a work in progress, and any input or help is appreciated. Feel free to make pull requests. All the work here is available under the MIT licence.
 
-Here's the goal for generating a simple plot:
-```html
-<!doctype html>
-<title>the littlest plot</title>
-<div id="main"></div>
-<script src="subplot.js"></script>
-<script src="histogram.js"></script>
-<script src="scatter.js"></script>
-<script>
-subplot = d3.select("#main").call(Subplot.init([1,2]));
-Histogram.init('data1.json', subplot.frames[0])
-Scatter.init('data2.json', subplot.frames[1])
-</script>
-```
+## Documentation
+
+* [metabolic map](metabolic-map)
 
 ## Inspiration
 
