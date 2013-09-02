@@ -6,3 +6,5 @@
     * Metabolic reaction fluxes
     * Molecular machine statuses – DNA polymerase, RNA polymerase, ribosome, FtsZ ring
     * Chromosome copy number, superhelicity, integrity, and DNA binding status
+
+* [Visbi conference](http://vizbi.org/) an annual conference highlighting visualizations for biological data
