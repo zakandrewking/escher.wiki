@@ -8,6 +8,6 @@
     * Chromosome copy number, superhelicity, integrity, and DNA binding status
 * [Omix](http://www.omix-visualization.com/), a commercial modeling & visualization tool for metabolic pathways.
 * [NaviCell](https://navicell.curie.fr/): a web-based environment for navigation, curation and maintenance of
-large molecular interaction maps. doi:` [10.1186/1752-0509-7-100](http://dx.doi.org/10.1186/1752-0509-7-100)
+large molecular interaction maps. doi:` `[10.1186/1752-0509-7-100](http://dx.doi.org/10.1186/1752-0509-7-100)
 
 * [Visbi conference](http://vizbi.org/), an annual conference highlighting visualizations for biological data.
