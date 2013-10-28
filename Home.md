@@ -9,6 +9,7 @@ This is a work in progress, and any input or help is appreciated. Feel free to m
 ## Documentation
 
 * [metabolic map](https://github.com/zakandrewking/visbio/wiki/metabolic-map)
+* [performance notes](https://github.com/zakandrewking/visbio/wiki/performance-notes)
 
 ## Inspiration
 
