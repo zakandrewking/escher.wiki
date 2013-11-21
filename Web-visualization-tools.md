@@ -11,6 +11,7 @@
     + [jsPlumb](http://jsplumbtoolkit.com/)
 + Python
     + [d3py](https://github.com/mikedewar/d3py)
+    + [Bokeh](http://bokeh.pydata.org/)
 + Other interesting projects
     + [plot.ly](https://plot.ly/)
     + [CircuitLab](https://www.circuitlab.com/)
