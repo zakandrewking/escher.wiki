@@ -9,5 +9,6 @@
 * [Omix](http://www.omix-visualization.com/), a commercial modeling & visualization tool for metabolic pathways.
 * [NaviCell](https://navicell.curie.fr/), a web-based environment for navigation, curation and maintenance of
 large molecular interaction maps. doi:[10.1186/1752-0509-7-100](http://dx.doi.org/10.1186/1752-0509-7-100)
-
+* [Biographer](https://code.google.com/p/biographer/) is a biological network layout and visualization tool.
+    * Demo: http://semanticsbml.org/biographer
 * [Visbi conference](http://vizbi.org/), an annual conference highlighting visualizations for biological data.
