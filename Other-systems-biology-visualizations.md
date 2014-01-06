@@ -12,3 +12,4 @@ large molecular interaction maps. doi:[10.1186/1752-0509-7-100](http://dx.doi.or
 * [Biographer](https://code.google.com/p/biographer/) is a biological network layout and visualization tool.
     * Demo: http://semanticsbml.org/biographer
 * [Visbi conference](http://vizbi.org/), an annual conference highlighting visualizations for biological data.
+* [MetDraw](http://csbl.bitbucket.org/metdraw), a tool for automated layout of metabolic reaction maps.
