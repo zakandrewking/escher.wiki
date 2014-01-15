@@ -2,7 +2,9 @@ Welcome to the visbio wiki!
 
 ## The vision for visbio
 
-Visbio was made to solve a specific problem:  In systems biology, datasets are too large for traditional visualization. Each data mining excursion would benefit from a slightly different visualization approach. In the past couple years, with the advent of simple, modularized, web-based visualizaiton tools, it has become possible to design specific and interactive visualizations for any set of data. The goal of this project is to collect a set of such interactive plots, maps, graphs, dashboards, and images. 
+In systems biology, datasets are too large for traditional visualization. Each data mining excursion would benefit from a slightly different visualization approach. In the past couple years, with the advent of simple, modularized, web-based visualization tools, it has become possible to design specific and interactive visualizations for any application. The goal of this project is to collect a set of such interactive plots, maps, graphs, dashboards, and images. 
+
+The first tool available as part of *visbio* is a web-based viewer and builder for maps derived from the [SimPheny](http://genomicscience.energy.gov/pubs/2005abstracts/bioinfo.pdf) metabolic mapping tool.
 
 This is a work in progress, and any input or help is appreciated. Feel free to make pull requests. All the work here is available under the [MIT licence](http://opensource.org/licenses/MIT).
 
