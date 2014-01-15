@@ -12,7 +12,6 @@ This is a work in progress, and any input or help is appreciated. Feel free to m
 * [Javascript API reference](https://github.com/zakandrewking/visbio/wiki/js-api)
 * [Python API reference](https://github.com/zakandrewking/visbio/wiki/python-api)
 * [*visbio* utilities](https://github.com/zakandrewking/visbio/wiki/utilities)
-* [metabolic map](https://github.com/zakandrewking/visbio/wiki/metabolic-map)
 * [performance notes](https://github.com/zakandrewking/visbio/wiki/performance-notes)
 
 ## Inspiration
