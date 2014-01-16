@@ -38,6 +38,6 @@ Outputs the maps as a standalone HTML file. Supply _outfilepath_ to save the fil
 
 Generates a temporary HTML file and launches it with the default application. Note: If _.html_ files are associated with an application other than your browser, then this function will not behave as advertised. The **create_standalone_html**() function is a safer bet.
 
-*_repr_html*()
+**\_repr_html**()
 
-Generates the html map view. When a **Map** is generated in an IPython Notebook (and not assigned to a variable), then *_repr_html*() is called automatically and the map will appear.
+Generates the html map view. When a **Map** is generated in an IPython Notebook (and not assigned to a variable), then **\_repr_html**() is called automatically and the map will appear.
