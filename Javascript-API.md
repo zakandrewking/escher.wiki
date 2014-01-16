@@ -1,5 +1,3 @@
-## Javascript API
-
 ### Flux
 
 The json format is:
