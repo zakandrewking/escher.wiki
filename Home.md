@@ -11,7 +11,7 @@ This is a work in progress, and any input or help is appreciated. Feel free to m
 ## Documentation
 
 * [Getting started (README)](https://github.com/zakandrewking/visbio/blob/master/README.md)
-* [Javascript API reference](Javascript-API)
+* [Javascript API reference](wiki/Javascript-API)
 * [Python API reference](https://github.com/zakandrewking/visbio/wiki/python-api)
 * [*visbio* utilities](https://github.com/zakandrewking/visbio/wiki/utilities)
 * [performance notes](https://github.com/zakandrewking/visbio/wiki/performance-notes)
