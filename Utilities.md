@@ -1,5 +1,3 @@
-## Utilities
-
 ### Generating maps
 
 To generate a json map file from svg, run:
