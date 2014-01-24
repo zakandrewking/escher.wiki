@@ -1,6 +1,6 @@
 Welcome to the *Escher* wiki!
 
-## The vision for *Escher*
+## The vision for the *Escher* toolbox
 
 In systems biology, datasets are too large for traditional static plots. Each data mining excursion would benefit from a slightly different visualization approach. In the past couple years, with the advent of simple, modularized, web-based visualization tools, it has become possible to design specific and interactive visualizations for any application. The goal of this project is to collect a set of such interactive plots, maps, graphs, dashboards, and images. 
 
