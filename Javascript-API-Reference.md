@@ -12,11 +12,11 @@ If you are using maps imported from SimPheny with a version of Escher < v0.3.2, 
 
 This is a known issue with Simpheny maps. The solution is to add new entries to the flux object, where the keys are the reaction *names* and values are the fluxes. For this case, you would have:
 
-```
+```javascript
 { "ACONTa": 7.0,
-"ACONTb": 7.0,
-"aconitase (half-reaction A, Citrate hydro-lyase)": 7.0,
-""aconitase (half-reaction B, Isocitrate hydro-lyase)": 7.0}
+  "ACONTb": 7.0,
+  "aconitase (half-reaction A, Citrate hydro-lyase)": 7.0,
+  "aconitase (half-reaction B, Isocitrate hydro-lyase)": 7.0}
 ```
 
 That hack will fix your map. This will be fixed in the next release, v0.4.0.
