@@ -15,6 +15,7 @@ This is a work in progress, and any input or help is appreciated. Feel free to m
 * [[Python API Reference]]
 * [[Utilities]]
 * [[Performance notes]]
+* [[Development Roadmap]]
 
 ## Inspiration
 
