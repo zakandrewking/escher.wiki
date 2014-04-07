@@ -10,4 +10,4 @@ To install Escher for developement, you should fork the github repository and cl
 
 `pip install jasmine`
 
-Then, from the escher home directory, run the `jasmine` command, and the test results should appear in a browser.
+Then, from the escher home directory, run the `jasmine` command, and a test server will start.
