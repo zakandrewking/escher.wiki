@@ -20,13 +20,13 @@ When a Map object is created, the map data is automatically downloaded and cache
 
 ## API
 
-#### escher.Map
+#### escher.Builder
 
-**Map**(map_name="e-coli-core", flux={})
+**Builder**(map_name="e-coli-core", flux={})
 
-Generates a new **Map** object.
+Generates a new **Builder** object.
 
-* map_name: This is the map ID available from [[http://zakandrewking.github.io/escher/]]. The map data will be downloaded when **Map**() is called, if it is not already cached.
+* map_name: This is the map ID available from [[http://zakandrewking.github.io/escher/]]. The map data will be downloaded when **Builder**() is called, if it is not already cached.
 
 * flux: A dictionary with reaction IDs as keys and flux values as keys.
 
