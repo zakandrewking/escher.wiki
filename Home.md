@@ -16,6 +16,7 @@ This is a work in progress, and any input or help is appreciated. Feel free to m
 * [[Utilities]]
 * [[Performance notes]]
 * [[Development Roadmap]]
+* [[Tips for Development]]
 
 ## Inspiration
 
