@@ -14,3 +14,4 @@ large molecular interaction maps. doi:[10.1186/1752-0509-7-100](http://dx.doi.or
 * [Visbi conference](http://vizbi.org/), an annual conference highlighting visualizations for biological data.
 * [MetDraw](http://csbl.bitbucket.org/metdraw), a tool for automated layout of metabolic reaction maps.
 * [EcoCyc maps](http://ecocyc.org/overviewsWeb/celOv.shtml)
+* [Regulatory network browser](http://www.regulatorynetworks.org/), force-directed visualizations of regulatory networks using d3.js.
