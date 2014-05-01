@@ -13,6 +13,7 @@ This is a work in progress, and any input or help is appreciated. Feel free to m
 * [Getting started (README)](https://github.com/zakandrewking/escher/blob/master/README.md)
 * [[Javascript API Reference]]
 * [[Python API Reference]]
+* [[Example IPython Notebooks]]
 * [[Utilities]]
 * [[Performance notes]]
 * [[Development Roadmap]]
