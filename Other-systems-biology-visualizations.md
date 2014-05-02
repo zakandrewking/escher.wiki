@@ -15,3 +15,4 @@ large molecular interaction maps. doi:[10.1186/1752-0509-7-100](http://dx.doi.or
 * [MetDraw](http://csbl.bitbucket.org/metdraw), a tool for automated layout of metabolic reaction maps.
 * [EcoCyc maps](http://ecocyc.org/overviewsWeb/celOv.shtml)
 * [Human Transcription Factor Regulatory Networks browser](http://www.regulatorynetworks.org/), force-directed visualizations of regulatory networks using d3.js.
+* [Pathway Pioneer](http://www.pathwaypioneer.org/), a metabolic model reconstruction and visualization toolbox with a web interface.
