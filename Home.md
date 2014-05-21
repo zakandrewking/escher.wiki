@@ -8,7 +8,7 @@ The first tool available as part of the *Escher* toolbox is a web-based viewer a
 
 This is a work in progress, and any input or help is appreciated. Feel free to make pull requests. Unless otherwise noted, the work here is available under the [MIT licence](http://opensource.org/licenses/MIT).
 
-## Documentation
+## Documentation (Under Construction)
 
 * [Getting started (README)](https://github.com/zakandrewking/escher/blob/master/README.md)
 * [[Javascript API Reference]]
