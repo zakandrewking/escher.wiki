@@ -14,7 +14,7 @@ Welcome to the *Escher* wiki!
 ## Inspiration
 
 * [[Web visualization tools]]
-* [[Other systems biology visualizations]]
+* [[Systems biology visualizations]]
 
 ## The vision for the *visbio* and *Escher*
 
