@@ -1,11 +1,17 @@
 _escher_ includes a Python package for building maps. Maps generated with the Python API can be viewed in a browser, shared as standalone HTML files, or displayed directly in an IPython Notebook.
 
+## Dependencies
+
+- Jinja2
+- tornado
+- cobra, 0.3.0b1 or later
+
 ## Installation
 
 The Python package for _Escher_ can be installed using pip:
 
 ```shell
-pip install escher
+pip install escher --pre
 ```
 
 Alternatively, one can download the [[source files|https://github.com/zakandrewking/escher/releases]] and install the package directly:
