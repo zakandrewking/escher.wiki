@@ -40,7 +40,7 @@ Generates a new **Builder** object.
 
 Outputs the maps as a standalone HTML file. Supply _outfilepath_ to save the file to a particular location. If _outfilepath_ is not supplied, then a temporary file is generated and displayed. Paste this file path into a web browser to view the map.
 
-**view_browser**()
+**display_in_browser**()
 
 Generates a temporary HTML file and launches it with the default application. Note: If _.html_ files are associated with an application other than your browser, then this function will not behave as advertised. The **create_standalone_html**() function is a safer bet.
 
