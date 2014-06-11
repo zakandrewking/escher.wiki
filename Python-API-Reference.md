@@ -36,7 +36,7 @@ Generates a new **Builder** object.
 
 * flux: A dictionary with reaction IDs as keys and flux values as keys.
 
-**create_standalone_html**(outfilepath=None)
+**save_html**(outfilepath=None)
 
 Outputs the maps as a standalone HTML file. Supply _outfilepath_ to save the file to a particular location. If _outfilepath_ is not supplied, then a temporary file is generated and displayed. Paste this file path into a web browser to view the map.
 
