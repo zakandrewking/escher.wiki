@@ -6,7 +6,6 @@ Welcome to the *Escher* wiki!
 * [[Javascript API Reference]]
 * [[Python API Reference]]
 * [[Example IPython Notebooks]]
-* [[Utilities]]
 * [[Performance notes]]
 * [[Development Roadmap]]
 * [[Tips for Development]]
