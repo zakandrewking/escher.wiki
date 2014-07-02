@@ -17,3 +17,4 @@
 * Advanced node search. 
 * A selection of automatic layouts. (e.g., http://www.adaptagrams.org/, http://csbl.bitbucket.org/metdraw/)
 * Align/distribute/apply a layout on a selection of nodes.
+* Consider incorporating some Functional Reactive Programming concepts
