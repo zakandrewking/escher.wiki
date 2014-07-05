@@ -18,3 +18,4 @@
 * A selection of automatic layouts. (e.g., http://www.adaptagrams.org/, http://csbl.bitbucket.org/metdraw/)
 * Align/distribute/apply a layout on a selection of nodes.
 * Consider incorporating some Functional Reactive Programming concepts (e.g. Bacon.js)
+* Do a better job of separating Model and View
