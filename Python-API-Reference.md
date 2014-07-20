@@ -54,8 +54,13 @@ The following functions can be used to set the scale for reaction and metabolite
 
 The easiest way to use data scales is to leave both domains on auto (the default). Then, use the _range_ functions listed below to change the color and size of metabolite circles and reaction arrows. Pass a 3 element array to each function to specify the colors and sizes. The the range entries mean one of the following, depending on whether the minimum value is less that zero:
 
-color: `[color at 0, color at data minimum, color at data maximum]` `[color at data minimum, color at 0, color at data maximum]`
-size:  `[size at 0, size at data minimum, size at data maximum]` `[size at data minimum, size at 0, size at data maximum]`
+color:
+- `[color at 0, color at data minimum, color at data maximum]` (0 < minimum)
+- `[color at data minimum, color at 0, color at data maximum]` (0 > minimum)
+
+size:
+- `[size at 0, size at data minimum, size at data maximum]` (0 < minimum)
+- `[size at data minimum, size at 0, size at data maximum]` (0 > minimum)
 
 Play around with different color and size ranges to get the effect you want. Or, edit all of these settings in the web interface, using the Data > Settings menu.
 
