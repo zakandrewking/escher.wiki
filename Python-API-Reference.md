@@ -62,7 +62,7 @@ size:
 - `[size at 0, size at data minimum, size at data maximum]` (0 < minimum)
 - `[size at data minimum, size at 0, size at data maximum]` (0 > minimum)
 
-Play around with different color and size ranges to get the effect you want. Or, edit all of these settings in the web interface, using the Data > Settings menu.
+Play around with different color and size ranges to get the effect you want. Or, edit all of these settings in the [web interface](http://zak.ucsd.edu:7778/builder.html?model_name=iJO1366&map_name=iJO1366_central_metabolism&example_data), using the Data > Settings menu.
 
 **set_auto_metabolite_domain**(auto_metabolite_domain)
 
