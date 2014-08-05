@@ -24,6 +24,37 @@ python setup.py install
 
 When a Map object is created, the map data is automatically downloaded and cached locally. A list of map IDs that are available are kept up-to-date at [[http://zakandrewking.github.io/escher/]].
 
+## Using custom maps
+
+There are three ways to use Escher json files (maps and models) in the Python interface.
+
+1. Pass JSON strings to escher.Builder()
+
+The Builder class accepts two arguments, *map_json* and *model_json*, that accept strings of JSON data for maps and models. For example, this code loads a local JSON file for an escher map, and generates a Builder for the map:
+
+```python
+with open('my_map.json', 'r') as f:
+    json_string = f.read()
+b = escher.Builder(map_json=json_string)
+```
+
+2. Add maps and models to the cache directory.
+
+Any maps and models in the cache directory are available by name. Use the function **escher.get_cache_dir**() to locate the cache directory in your filesystem. Then, you can access those files by passing their names to the arguments *map_name* and *model_name*. For example, if the file *my_map.json* is in the directory `~/my/cache_dir/maps`, then load that map with this code snippet:
+
+```python
+b = escher.Builder(map_name='my_map')
+```
+
+3. Serve maps and models from another URL.
+
+You can serve maps and models from any URL, by changing the value of *escher.urls.map_download* and *escher.urls.model_download* to appropriate URLs. For instance:
+
+```python
+escher.urls.map_download = 'http://my.server.org/escher_maps'
+b = escher.Builder(map_name='my_map_on_the_web')
+```
+
 ## API
 
 ### escher.Builder
@@ -32,9 +63,23 @@ When a Map object is created, the map data is automatically downloaded and cache
 
 Generates a new **Builder** object.
 
-* map_name: This is the map ID available from [[http://zakandrewking.github.io/escher/]]. The map data will be downloaded when **Builder**() is called, if it is not already cached.
+* map_name: a string specifying a map to be downloaded from the Escher web server. This is the map ID available from [[http://zakandrewking.github.io/escher/]]. The map data will be downloaded when **Builder**() is called, if it is not already cached.
 
-* flux: A dictionary with reaction IDs as keys and flux values as keys.
+* map_json: a json string, or a file path to a json file, or a URL specifying a json file to be downloaded.
+
+* model_name: a string specifying a model to be downloaded from the Escher web server. This is the model ID available from [[http://zakandrewking.github.io/escher/]]. The map data will be downloaded when **Builder**() is called, if it is not already cached.
+
+* model_json: a json string, or a file path to a json file, or a URL specifying a json file to be downloaded.
+
+* reaction_data: a dictionary with keys that correspond to reaction ids and values that will be mapped to reaction arrows and labels.
+
+* reaction_data: a dictionary with keys that correspond to metabolite ids and values that will be mapped to metabolite nodes and labels.
+
+* local_host: a hostname that will be used for any local files in dev mode. Defaults to the current host.
+
+* embedded_css: a css string to be embedded with the Escher SVG. Required for js_source 'dev' or 'local'
+
+* safe: if True, then loading files from the filesytem is not allowed. This is to ensure the safety of using Builder with a web server.
 
 **save_html**(outfilepath=None)
 
