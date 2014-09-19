@@ -8,7 +8,7 @@ Model and map names cannot include the following characters: `<>:"/\|?*+`. The `
 
 If you add a file to the cache manually, be sure to follow the organizational structure of the cache:
 
-`
+```
 /organisms/e_coli/models/my_custom_model.json
 /organisms/e_coli/models/my_custom_model/maps/my_custom_map.json
-`
+```
