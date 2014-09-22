@@ -2,7 +2,7 @@
 
 Files with any name can be loaded into Escher via the web interface. However, files hosted on the Escher server must follow these rules.
 
-Model and map names cannot include the following characters: `<>:"/\|?*+`. The `+` character is used for the model and map shorthand annotation, and the rest are invalid for Windows filenames.
+Model and map names cannot include the following characters: `<>:"/\|?*.`. The `.` character is used for the model and map shorthand annotation, and the rest are invalid for Windows filenames.
 
 # Manually adding files to the cache
 
