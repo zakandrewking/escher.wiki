@@ -57,7 +57,7 @@ b = escher.Builder(map_name='my_map_on_the_web')
 
 ## Javascript Source
 
-The *js_source* option lets you choose where to load the escher library from. Note: In the IPython notebook, do not try to mix js_source options. Once Escher is loaded from the web, it will not load again from the local Escher installation.
+The *js_source* option lets you choose where to load the Escher library from. Note: In the IPython notebook, do not try to mix *js_source* options. Once Escher is loaded from the web, it will not load again from the local Escher installation.
 
 ## API
 
