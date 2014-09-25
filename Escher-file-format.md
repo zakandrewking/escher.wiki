@@ -12,3 +12,7 @@ If you add a file to the cache manually, be sure to follow the organizational st
 /organisms/e_coli/models/my_custom_model.json
 /organisms/e_coli/models/my_custom_model/maps/my_custom_map.json
 ```
+
+# json-schema
+
+Maps are validated using [json-schema](http://json-schema.org/). Versioning for the Escher map schema will more or less follow [SchemaVer](http://snowplowanalytics.com/blog/2014/05/13/introducing-schemaver-for-semantic-versioning-of-schemas/)
