@@ -17,3 +17,4 @@ large molecular interaction maps. doi:[10.1186/1752-0509-7-100](http://dx.doi.or
 * [Human Transcription Factor Regulatory Networks browser](http://www.regulatorynetworks.org/), force-directed visualizations of regulatory networks using d3.js.
 * [Pathway Pioneer](http://www.pathwaypioneer.org/), a metabolic model reconstruction and visualization toolbox with a web interface.
 * [BioJS](https://www.ebi.ac.uk/Tools/biojs/registry/index.html), reusable components for presenting Biological data at EMBL.
+* [Partek](http://www.partek.com/partekpathway)
