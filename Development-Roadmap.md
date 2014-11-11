@@ -19,3 +19,4 @@
 * Align/distribute/apply a layout on a selection of nodes.
 * Consider incorporating some Functional Reactive Programming concepts (e.g. Bacon.js)
 * Do a better job of separating Model and View
+* 'headless' Escher in node.js, as suggested by @jotech [#71](https://github.com/zakandrewking/escher/issues/71)
