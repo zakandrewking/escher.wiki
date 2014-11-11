@@ -3,9 +3,8 @@ Welcome to the *Escher* wiki!
 ## Documentation (Under Construction)
 
 * [Getting started (README)](https://github.com/zakandrewking/escher/blob/master/README.md)
+* API Documentation on [ReadTheDocs](http://escher.readthedocs.org/en/latest/index.html)
 * [[Escher File Format]]
-* [[Javascript API Reference]]
-* [[Python API Reference]]
 * [[Example IPython Notebooks]]
 * [[Performance notes]]
 * [[Development Roadmap]]
