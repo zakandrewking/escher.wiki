@@ -1,9 +1,3 @@
-# 0.3.x
-+ Proof of concept
-+ Python module with example maps of _E. coli_
-+ Very rudimentary map builder (really just a demo)
-+ Map import from SimPheny and BIGG
-
 # 1.0.x
 + Implement a fully functional map builder
 + Complete independence from SimPheny/BIGG
@@ -20,3 +14,4 @@
 * Consider incorporating some Functional Reactive Programming concepts (e.g. Bacon.js)
 * Do a better job of separating Model and View
 * 'headless' Escher in node.js, as suggested by @jotech [#71](https://github.com/zakandrewking/escher/issues/71)
+* move to a utility library like lodash
