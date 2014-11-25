@@ -14,4 +14,4 @@
 * Consider incorporating some Functional Reactive Programming concepts (e.g. Bacon.js)
 * Do a better job of separating Model and View
 * 'headless' Escher in node.js, as suggested by @jotech [#71](https://github.com/zakandrewking/escher/issues/71)
-* move to a utility library like lodash
+* move to a utility library like lodash or ramda ([comparison](http://bahmutov.calepin.co/lodash-to-ramda-example.html), [2](http://fr.umio.us/why-ramda/))
