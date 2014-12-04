@@ -1,6 +1,6 @@
 Welcome to the *Escher* wiki!
 
-* [Documentation](http://escher.readthedocs.org/en/latest/index.html)
+* Escher [Help and Documentation](http://escher.readthedocs.org/en/latest/index.html)
 * [[Escher File Format]]
 * [[Example IPython Notebooks]]
 * [[Performance notes]]
