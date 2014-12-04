@@ -1,6 +1,6 @@
 Welcome to the *Escher* wiki!
 
-Help and documentation for Escher can be found here: http://escher.readthedocs.org/en/latest/index.html
+Help and documentation for Escher can be found here: http://escher.readthedocs.org
 
 * [[Escher File Format]]
 * [[Example IPython Notebooks]]
