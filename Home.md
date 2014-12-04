@@ -1,9 +1,6 @@
 Welcome to the *Escher* wiki!
 
-## Documentation (Under Construction)
-
-* [Getting started (README)](https://github.com/zakandrewking/escher/blob/master/README.md)
-* API Documentation on [ReadTheDocs](http://escher.readthedocs.org/en/latest/index.html)
+* [Documentation](http://escher.readthedocs.org/en/latest/index.html)
 * [[Escher File Format]]
 * [[Example IPython Notebooks]]
 * [[Performance notes]]
