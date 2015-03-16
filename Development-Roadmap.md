@@ -1,10 +1,3 @@
-# 1.0.x
-+ Implement a fully functional map builder
-+ Complete independence from SimPheny/BIGG
-+ Share maps between Python and Javascript libraries
-+ Basic search functionality
-+ Export as SBML-layout
-
 # 2.0 and beyond
 * Split nodes. Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * Use basic SBGN symbols to represent metabolites and reactions.
