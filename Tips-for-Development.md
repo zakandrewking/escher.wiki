@@ -8,6 +8,6 @@ Upload to PyPi (https://packaging.python.org). Make sure you have a `~/.pypirc` 
 
 ```
 pip setup.py sdist
-pip setup.py bdist_wheel --universal`
+pip setup.py bdist_wheel --universal
 twine upload dist/*
 ```
