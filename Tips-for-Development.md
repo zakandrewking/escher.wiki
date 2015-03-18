@@ -1,13 +1,13 @@
-A number of tools make development of Escher a lot easier. These include:
+## JavaScript Dev files
 
-- require.js
-- jasmine and jasmine-py
-- py.test
+The Escher library is packaged using require.js. To run a server with the unpackaged files, add a file called `.can_dev` to the top Escher directory. Then, when you load the escher web application locally, you should see options in the Tool dropdown menu for `Builder (dev)` and `Viewer (dev)`
 
-To install Escher for developement, you should fork the github repository and clone your fork. Do not install with `python setup.py install`, as this method removes all the source files from the installation directory. Instead, add the escher/escher directory to your PYTHONPATH, or add a .pth file to your site-packaages.
+## Publishing to PyPI
 
-### Install jasmine-py
+Upload to PyPi (https://packaging.python.org). Make sure you have a `~/.pypirc` file. Then:
 
-`pip install jasmine`
-
-Then, from the escher home directory, run the `jasmine` command, and a test server will start.
+```
+pip setup.py sdist
+pip setup.py bdist_wheel --universal`
+twine upload dist/*
+```
