@@ -21,3 +21,4 @@ large molecular interaction maps. doi:[10.1186/1752-0509-7-100](http://dx.doi.or
 * [MapMan](http://mapman.gabipd.org/web/guest/mapman)
 * [MetaboAnalyst](http://www.metaboanalyst.ca/MetaboAnalyst/)
 * [InCroMAP](http://www.cogsys.cs.uni-tuebingen.de/software/InCroMAP/) Integrated analysis of Cross-platform MicroArray and Pathway data
+* [Mimoza](http://mimoza.bordeaux.inria.fr/), a web-based metabolic model visualization and navigation system
