@@ -10,3 +10,4 @@
 * move to a utility library like lodash or ramda ([comparison](http://bahmutov.calepin.co/lodash-to-ramda-example.html), [2](http://fr.umio.us/why-ramda/))
 * static typing with [flow](http://flowtype.org/)
 * load background images to guide building
+* Show the transpose map (i.e. node map)
