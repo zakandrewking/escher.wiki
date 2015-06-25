@@ -8,6 +8,6 @@
 * Do a better job of separating Model and View
 * 'Headless' Escher in node.js, as suggested by @jotech [#71](https://github.com/zakandrewking/escher/issues/71)
 * Move to a utility library like lodash or ramda ([comparison](http://bahmutov.calepin.co/lodash-to-ramda-example.html), [2](http://fr.umio.us/why-ramda/))
-* Static typing with [flow](http://flowtype.org/)
+* Rework modules with ES6 syntax and a library like Babel. Consider using a package manager/build tool. 
 * Load background images to guide building
 * Show the transpose map (i.e. node map)
