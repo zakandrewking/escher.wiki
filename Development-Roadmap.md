@@ -15,3 +15,4 @@
 
 # 2.0 API updates
 - rename builder.css to escher.css
+- Better division of arguments/properties between `escher.Builder.__init__()` and the display functions (`display_in_notebook()`, `display_in_browser()`, `save_html()`)
