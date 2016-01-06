@@ -9,6 +9,7 @@
 * Load background images to guide building
 * Show the transpose map (i.e. node map)
 * Rework modules with ES6 syntax and a library like Babel. 
+* Provide Escher in tools like Galaxy and Benchling
 * [DONE with Settings.js] Consider incorporating some Functional Reactive Programming concepts (e.g. Bacon.js)
 * [DONE in 1.4 with npm and grunt] Consider using a package manager/build tool. 
 * [DONE in 1.3 with underscore.js] Move to a utility library like lodash or ramda ([comparison](http://bahmutov.calepin.co/lodash-to-ramda-example.html), [2](http://fr.umio.us/why-ramda/))
