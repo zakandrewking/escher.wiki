@@ -2,10 +2,8 @@ Welcome to the *Escher* wiki!
 
 Help and documentation for Escher can be found here: http://escher.readthedocs.org
 
-* [[Escher File Format]]
 * [[Performance notes]]
 * [[Development Roadmap]]
-* [[Tips for Development]]
 
 ## Inspiration
 
