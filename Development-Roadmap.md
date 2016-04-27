@@ -21,7 +21,7 @@
 * [DONE in 1.4 with npm and grunt] Consider using a package manager/build tool. 
 * [DONE in 1.3 with underscore.js] Move to a utility library like lodash or ramda ([comparison](http://bahmutov.calepin.co/lodash-to-ramda-example.html), [2](http://fr.umio.us/why-ramda/))
 
-# 2.0 API updates
+# 2.0 Planned API changes
 - rename builder.css to escher.css
 - Better division of arguments/properties between `escher.Builder.__init__()` and the display functions (`display_in_notebook()`, `display_in_browser()`, `save_html()`)
     - As an example, the `local_host` argument makes more sense with the display functions
