@@ -2,7 +2,7 @@
 * Compartment visualization
   - Use this as an opportunity to test [tinier.js](https://github.com/zakandrewking/tinier) for component organization and inheritance
 * Align, distribute, or apply a layout to a selection of nodes.
-* Synonym management via [eBiGG Models](http://bigg.ucsd.edu)
+* Synonym management via [BiGG Models](http://bigg.ucsd.edu)
 * Split nodes. Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * API for embedding tooltips and plots
 * More annotation features: text size for text annotations, links to other maps
