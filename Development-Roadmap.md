@@ -1,3 +1,5 @@
+Lots of ideas have floated into the [issue tracker](https://github.com/zakandrewking/escher/issues). In addition, we have the following plans:
+
 # 1.5+
 * Compartment visualization
   - Use this as an opportunity to test [tinier.js](https://github.com/zakandrewking/tinier) for component organization and inheritance
