@@ -20,10 +20,6 @@
 * Split map and data selection GUI (sliders, dropdowns, etc) for larger datasets
 * Visualize reaction and gene data at the same time
 
-* [DONE with Settings.js] Consider incorporating some Functional Reactive Programming concepts (e.g. Bacon.js)
-* [DONE in 1.4 with npm and grunt] Consider using a package manager/build tool. 
-* [DONE in 1.3 with underscore.js] Move to a utility library like lodash or ramda ([comparison](http://bahmutov.calepin.co/lodash-to-ramda-example.html), [2](http://fr.umio.us/why-ramda/))
-
 # 2.0 Planned API changes
 - rename builder.css to escher.css
 - Better division of arguments/properties between `escher.Builder.__init__()` and the display functions (`display_in_notebook()`, `display_in_browser()`, `save_html()`)
