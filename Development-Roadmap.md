@@ -8,6 +8,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Split nodes. Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * API for embedding tooltips and plots
 * More annotation features: text size for text annotations, links to other maps
+* Time-series visualization with sliders
 
 # 2.0 and beyond
 * Use basic SBGN symbols to represent metabolites and reactions.
