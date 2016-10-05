@@ -4,12 +4,9 @@ Help and documentation for Escher can be found here: http://escher.readthedocs.o
 
 Ask questions and learn about Escher development on Gitter: https://gitter.im/zakandrewking/escher
 
-## Development Docs
+A few documents are hosted here:
 
 * [[Performance notes]]
 * [[Development Roadmap]]
-
-## Inspiration
-
 * [[Web visualization tools]]
 * [[Systems biology visualizations]]
