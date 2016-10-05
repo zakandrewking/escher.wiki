@@ -4,6 +4,8 @@ Help and documentation for Escher can be found here: http://escher.readthedocs.o
 
 Ask questions and learn about Escher development on Gitter: https://gitter.im/zakandrewking/escher
 
+## Development Docs
+
 * [[Performance notes]]
 * [[Development Roadmap]]
 
@@ -11,5 +13,3 @@ Ask questions and learn about Escher development on Gitter: https://gitter.im/za
 
 * [[Web visualization tools]]
 * [[Systems biology visualizations]]
-
-This is a work in progress, and any input or help is appreciated. Feel free to make pull requests. Unless otherwise noted, the work here is available under the [MIT licence](http://opensource.org/licenses/MIT).
