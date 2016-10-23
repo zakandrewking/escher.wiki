@@ -27,4 +27,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 # 2.0 Planned API changes
 - rename builder.css to escher.css
 - Better division of arguments/properties between `escher.Builder.__init__()` and the display functions (`display_in_notebook()`, `display_in_browser()`, `save_html()`)
-    - As an example, the `local_host` argument makes more sense with the display functions
+  - As an example, the `local_host` argument makes more sense with the display functions
+  - `enable_editing` makes more sense in Builder 
+- Shortcuts for scales, and better, smarter default scales
+- Make a kwarg for absolute value and other common options
