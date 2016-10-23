@@ -30,4 +30,5 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
   - As an example, the `local_host` argument makes more sense with the display functions
   - `enable_editing` makes more sense in Builder 
 - Shortcuts for scales, and better, smarter default scales
+  - See ideas from cameo
 - Make a kwarg for absolute value and other common options
