@@ -24,6 +24,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Provide Escher in tools like Galaxy and Benchling
 * Split map and data selection GUI (sliders, dropdowns, etc) for larger datasets
 * Visualize reaction and gene data at the same time
+* map beautification script, esp. for labels
 
 # 2.0 Planned API changes
 - rename builder.css to escher.css
