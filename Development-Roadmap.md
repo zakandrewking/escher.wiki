@@ -2,14 +2,12 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 
 # Planned features (more or less in order)
 * Time-series visualization with sliders
-* Tooltips with tooltip API
 * Compartment visualization
   - Use this as an opportunity to test [tinier.js](https://github.com/zakandrewking/tinier) for component organization and inheritance
 * save workspace
 * Align, distribute, or apply a layout to a selection of nodes.
 * Synonym management via [BiGG Models](http://bigg.ucsd.edu) and [MetaNetX](http://www.metanetx.org/)
 * Split nodes. Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
-* API for embedding tooltips and plots
 * More annotation features: text size for text annotations, links to other maps
 
 # Wishlist [Add to me!]
