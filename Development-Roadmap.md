@@ -9,6 +9,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Synonym management via [BiGG Models](http://bigg.ucsd.edu) and [MetaNetX](http://www.metanetx.org/)
 * Split nodes. Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * More annotation features: text size for text annotations, links to other maps
+* Copy and paste between maps
 
 # Wishlist [Add to me!]
 * Use basic SBGN symbols to represent metabolites and reactions.
