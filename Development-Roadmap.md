@@ -5,7 +5,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Compartment visualization
   - Use this as an opportunity to test [tinier.js](https://github.com/zakandrewking/tinier) for component organization and inheritance
 * save workspace
-* Align, distribute, or apply a layout to a selection of nodes.
+* Align, distribute, or apply a layout to a selection of nodes. (circles, bifurcation, arc w radius)
 * Synonym management via [BiGG Models](http://bigg.ucsd.edu) and [MetaNetX](http://www.metanetx.org/)
 * Split nodes. Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * More annotation features: text size for text annotations, links to other maps
