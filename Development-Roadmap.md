@@ -11,6 +11,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * More annotation features: text size for text annotations, links to other maps
 * Copy and paste between maps
 * API for drawing maps
+* Semantic zoom (subsystem overview, labels, secondary metabolites, genes, reaction/met/gene names)
 
 # Wishlist [Add to me!]
 * Use basic SBGN symbols to represent metabolites and reactions.
