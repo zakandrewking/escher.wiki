@@ -12,7 +12,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Copy and paste between maps
 * API for drawing maps
 * Semantic zoom (subsystem overview, labels, secondary metabolites, genes, reaction/met/gene names)
-* Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also #203.
+* Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203).
 
 # Wishlist [Add to me!]
 * Use basic SBGN symbols to represent metabolites and reactions.
