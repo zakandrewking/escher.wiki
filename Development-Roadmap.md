@@ -30,7 +30,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Include condensed mode where metabolite labels are show in place of the circles
 
 # 2.0 Planned API changes
-- rename builder.css to escher.css
+- remove builder.css requirement: just embed with webpack
 - rename Builder to Escher
 - Better division of arguments/properties between `escher.Builder.__init__()` and the display functions (`display_in_notebook()`, `display_in_browser()`, `save_html()`)
   - As an example, the `local_host` argument makes more sense with the display functions
