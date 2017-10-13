@@ -2,16 +2,17 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 
 # Planned features (more or less in order)
 * Time-series visualization with sliders
+* Save workspace
+* Semantic zoom (subsystem overview, labels, secondary metabolites, genes, reaction/met/gene names)
+* UI to help build many subsystem maps for a model: e.g. find reactions not drawn in any map yet
 * Compartment visualization
-  - Use this as an opportunity to test [tinier.js](https://github.com/zakandrewking/tinier) for component organization and inheritance
-* save workspace
+  - Use this as an opportunity to test Preact for component organization and inheritance 
 * Align, distribute, or apply a layout to a selection of nodes. (circles, bifurcation, arc w radius)
 * Synonym management via [BiGG Models](http://bigg.ucsd.edu) and [MetaNetX](http://www.metanetx.org/)
 * Split nodes. Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * More annotation features: text size for text annotations, links to other maps
 * Copy and paste between maps
 * API for drawing maps
-* Semantic zoom (subsystem overview, labels, secondary metabolites, genes, reaction/met/gene names)
 * Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203).
 
 # Wishlist [Add to me!]
