@@ -23,8 +23,6 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * 'Headless' Escher in node.js, as suggested by @jotech [#71](https://github.com/zakandrewking/escher/issues/71)
 * Load background images to guide building
 * Show the transpose map (i.e. node map)
-* Rework modules with ES6 syntax and a library like Babel, or Typescript
-* Provide Escher in tools like Galaxy and Benchling
 * Split map and data selection GUI (sliders, dropdowns, etc) for larger datasets
 * Visualize reaction and gene data at the same time
 * map beautification script, esp. for labels
