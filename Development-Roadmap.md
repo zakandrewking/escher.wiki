@@ -28,6 +28,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Visualize reaction and gene data at the same time
 * map beautification script, esp. for labels
 * model comparison visualization
+* Include condensed mode where metabolite labels are show in place of the circles
 
 # 2.0 Planned API changes
 - rename builder.css to escher.css
