@@ -13,6 +13,8 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * More annotation features: text size for text annotations, links to other maps
 * API for drawing maps
 * Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203).
+* Improvements to docs
+  - Summary of available commands and keyboard shortcuts
 
 # Wishlist [Add to me!]
 * Use basic SBGN symbols to represent metabolites and reactions.
