@@ -12,6 +12,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
   - Use this as an opportunity to test Preact for component organization and inheritance 
 * Split nodes [#241](https://github.com/zakandrewking/escher/issues/241). Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * More annotation features: text size for text annotations, links to other maps
+* Increase the font size for metabolite & reaction labels
 * API for drawing maps
 * Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203).
 * Improvements to docs
