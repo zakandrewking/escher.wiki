@@ -43,4 +43,10 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
   - See ideas from cameo
 - Make a kwarg for absolute value and other common options
 - Include Preact and vanilla JavaScript entry points
-- Documented callbacks/hooks, including user actions like creating a new reaction
+- Documented callbacks/hooks, including user actions like creating a new reaction. We can do better than this:
+
+```
+builder.map.draw.callback_manager.set('create_reaction', function () {
+   ... do stuff ...
+})
+```
