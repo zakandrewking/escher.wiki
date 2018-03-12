@@ -4,7 +4,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Time-series visualization with sliders
 * Save workspace
 * Copy and paste between maps
-* Color scale bar
+* Color scale legend for loaded data types
 * Align, distribute, snap to grid, and apply a layout to a selection of nodes (circle, bifurcation, arc with radius)
 * UI to help build many subsystem maps for a model: e.g. find reactions not drawn in any map yet
 * Semantic zoom (subsystem overview, labels, secondary metabolites, genes, reaction/met/gene names)
