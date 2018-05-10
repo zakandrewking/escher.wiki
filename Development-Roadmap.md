@@ -9,7 +9,8 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * UI to help build many subsystem maps for a model: e.g. find reactions not drawn in any map yet
 * Semantic zoom (subsystem overview, labels, secondary metabolites, genes, reaction/met/gene names)
 * Compartment visualization
-  - Use this as an opportunity to test Preact for component organization and inheritance 
+  - Use this as an opportunity to test Preact for component organization and inheritance
+  - option for number of layers
 * Split nodes [#241](https://github.com/zakandrewking/escher/issues/241). Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * More annotation features: text size for text annotations, links to other maps
 * Increase the font size for metabolite & reaction labels
