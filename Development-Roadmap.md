@@ -17,6 +17,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203).
 * Improvements to docs
   - Summary of available commands and keyboard shortcuts
+* Pathway grouping (e.g. subsystems)
 
 # Wishlist [Add to me!]
 * Use basic SBGN symbols to represent metabolites and reactions.
