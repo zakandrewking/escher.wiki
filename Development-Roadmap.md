@@ -2,6 +2,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 
 # Planned features (more or less in order)
 * Time-series visualization with sliders
+* API to embed arbitrary SVG on the map next to reactions, chemicals, and genes (#273)
 * Save workspace
 * Copy and paste between maps
 * Color scale legend for loaded data types
