@@ -35,6 +35,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * map beautification script, esp. for labels
 * model comparison visualization
 * Include condensed mode where metabolite labels are show in place of the circles
+* Side-by-side visualization of the same map with two datasets
 
 # 2.0 Planned API changes
 - remove builder.css requirement: just embed with webpack
