@@ -4,15 +4,12 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Time-series visualization with sliders
 * API to embed arbitrary SVG on the map next to reactions, chemicals, and genes (#273)
 * Save workspace
-* Copy and paste between maps
+* Compartment visualization
 * Color scale legend for loaded data types
+* Split nodes [#241](https://github.com/zakandrewking/escher/issues/241). Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
+* Copy and paste between maps
 * Align, distribute, snap to grid, and apply a layout to a selection of nodes (circle, bifurcation, arc with radius)
 * UI to help build many subsystem maps for a model: e.g. find reactions not drawn in any map yet
-* Semantic zoom (subsystem overview, labels, secondary metabolites, genes, reaction/met/gene names)
-* Compartment visualization
-  - Use this as an opportunity to test Preact for component organization and inheritance
-  - option for number of layers
-* Split nodes [#241](https://github.com/zakandrewking/escher/issues/241). Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * More annotation features: text size for text annotations, links to other maps
 * Increase the font size for metabolite & reaction labels
 * API for drawing maps
@@ -20,6 +17,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Improvements to docs
   - Summary of available commands and keyboard shortcuts
 * Pathway grouping (e.g. subsystems)
+* Context menu to perform an action on a selection
 
 # Wishlist [Add to me!]
 * Use basic SBGN symbols to represent metabolites and reactions.
