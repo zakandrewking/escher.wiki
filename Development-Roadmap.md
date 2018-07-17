@@ -34,6 +34,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * model comparison visualization
 * Include condensed mode where metabolite labels are show in place of the circles
 * Side-by-side visualization of the same map with two datasets
+* Split arrow and metabolite color/size in half to visualize to datasets on top of each other (e.g. for FVA)
 
 # 2.0 Planned API changes
 - remove builder.css requirement: just embed with webpack
