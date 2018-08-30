@@ -13,6 +13,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * More annotation features: text size for text annotations, links to other maps
 * Increase the font size for metabolite & reaction labels
 * API for drawing maps
+* API for overriding the data source in the search box (callback function returns a reaction to draw)
 * Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203).
 * Improvements to docs
   - Summary of available commands and keyboard shortcuts
