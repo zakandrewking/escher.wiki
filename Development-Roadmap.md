@@ -11,6 +11,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Split nodes [#241](https://github.com/zakandrewking/escher/issues/241). Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * Copy and paste between maps
 * Align, distribute, snap to grid, and apply a layout to a selection of nodes (circle, bifurcation, arc with radius)
+* Quick access button for turning off tooltips; maybe a keyboard shortcut
 * First render in batches to avoid unresponsive UI
   - Also for semantic zoom renders & pasting
 * UI to help build many subsystem maps for a model: e.g. find reactions not drawn in any map yet
@@ -39,6 +40,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Include condensed mode where metabolite labels are show in place of the circles
 * Side-by-side visualization of the same map with two datasets
 * Split arrow and metabolite color/size in half to visualize to datasets on top of each other (e.g. for FVA)
+* Use hidden Voronoi diagrams with hover listeners to decide when to show tooltips
 
 # 2.0 Planned API changes
 - remove builder.css requirement: just embed with webpack
