@@ -11,6 +11,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Split nodes [#241](https://github.com/zakandrewking/escher/issues/241). Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * Copy and paste between maps
 * Align, distribute, snap to grid, and apply a layout to a selection of nodes (circle, bifurcation, arc with radius)
+* First render in batches to avoid unresponsive UI
 * UI to help build many subsystem maps for a model: e.g. find reactions not drawn in any map yet
 * More annotation features: text size for text annotations, links to other maps
 * Increase the font size for metabolite & reaction labels
