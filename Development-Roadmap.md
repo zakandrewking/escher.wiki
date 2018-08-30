@@ -54,6 +54,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 - Include Preact and vanilla JavaScript entry points
 - Documented callbacks/hooks, including user actions like creating a new reaction. We can do better than this:
 - Change `Q1` and `Q3` in scale objects to `q1` and `q3`
+- Take inspiration from http://recharts.org
 
 ```
 builder.map.draw.callback_manager.set('create_reaction', function () {
