@@ -1,6 +1,8 @@
 Lots of ideas have floated into the [issue tracker](https://github.com/zakandrewking/escher/issues). In addition, we have the following plans:
 
 # Planned features (more or less in order)
+
+* Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203).
 * Time-series visualization with sliders
 * API to embed arbitrary SVG on the map next to reactions, chemicals, and genes (#273)
 * Save workspace
@@ -14,7 +16,6 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Increase the font size for metabolite & reaction labels
 * API for drawing maps
 * API for overriding the data source in the search box (callback function returns a reaction to draw)
-* Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203).
 * Improvements to docs
   - Summary of available commands and keyboard shortcuts
 * Pathway grouping (e.g. subsystems)
