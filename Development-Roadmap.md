@@ -8,23 +8,24 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Save workspace
 * Compartment visualization
 * Color scale legend for loaded data types
-* Split nodes [#241](https://github.com/zakandrewking/escher/issues/241). Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * Copy and paste between maps
 * Align, distribute, snap to grid, and apply a layout to a selection of nodes (circle, bifurcation, arc with radius)
+* Split nodes [#241](https://github.com/zakandrewking/escher/issues/241). Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
+* Increase the font size for metabolite & reaction labels
+
+# Wishlist [Add to me!]
+
 * Quick access button for turning off tooltips; maybe a keyboard shortcut
 * First render in batches to avoid unresponsive UI
   - Also for semantic zoom renders & pasting
 * UI to help build many subsystem maps for a model: e.g. find reactions not drawn in any map yet
 * More annotation features: text size for text annotations, links to other maps
-* Increase the font size for metabolite & reaction labels
 * API for drawing maps
 * API for overriding the data source in the search box (callback function returns a reaction to draw)
 * Improvements to docs
   - Summary of available commands and keyboard shortcuts
 * Pathway grouping (e.g. subsystems)
 * Context menu to perform an action on a selection
-
-# Wishlist [Add to me!]
 * Use basic SBGN symbols to represent metabolites and reactions.
 * Advanced node search. 
 * Synonym management via [BiGG Models](http://bigg.ucsd.edu) and [MetaNetX](http://www.metanetx.org/)
