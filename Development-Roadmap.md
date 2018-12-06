@@ -44,11 +44,6 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Use hidden Voronoi diagrams with hover listeners to decide when to show tooltips
 
 # 2.0 Planned API changes
-- remove builder.css requirement: just embed with webpack
-- rename Builder to Escher
-- Better division of arguments/properties between `escher.Builder.__init__()` and the display functions (`display_in_notebook()`, `display_in_browser()`, `save_html()`)
-  - As an example, the `local_host` argument makes more sense with the display functions
-  - `enable_editing` makes more sense in Builder 
 - Shortcuts for scales, and better, smarter default scales
   - See ideas from cameo
 - Make a kwarg for absolute value and other common options
