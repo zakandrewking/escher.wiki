@@ -4,7 +4,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 
 * Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203) and [#275](https://github.com/zakandrewking/escher/pull/275).
 * Time-series visualization with sliders. See [#242](https://github.com/zakandrewking/escher/pull/242).
-* API to embed arbitrary SVG on the map next to reactions, chemicals, and genes (#273)
+* API to embed arbitrary SVG on the map next to reactions, chemicals, and genes (#273) Show rectangles to make space during drawing
 * Save workspace
 * Compartment visualization
 * Color scale legend for loaded data types
