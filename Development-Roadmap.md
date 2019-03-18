@@ -5,11 +5,11 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203) and [#275](https://github.com/zakandrewking/escher/pull/275).
 * Time-series visualization with sliders. See [#242](https://github.com/zakandrewking/escher/pull/242).
 * API to embed arbitrary SVG on the map next to reactions, chemicals, and genes (#273) Show rectangles to make space during drawing
+* Copy and paste between maps
+* Align, distribute, snap to grid, and apply a layout to a selection of nodes (circle, bifurcation, arc with radius)
 * Save workspace
 * Compartment visualization
 * Color scale legend for loaded data types
-* Copy and paste between maps
-* Align, distribute, snap to grid, and apply a layout to a selection of nodes (circle, bifurcation, arc with radius)
 * Split nodes [#241](https://github.com/zakandrewking/escher/issues/241). Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
 * Increase the font size for metabolite & reaction labels
 
