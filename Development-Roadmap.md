@@ -4,7 +4,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 
 * Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203) and [#275](https://github.com/zakandrewking/escher/pull/275).
 * Align, distribute, snap to grid, and apply a layout to a selection of nodes (circle, bifurcation, arc with radius)
-  * first: align vertical; align horizontal (ideally smart handling of secondary nodes); contrl/command to lock new-reaction arrow & rotation mode to 0;45;90deg etc; snap rotation center to a node
+  * first: ~align vertical; align horizontal (ideally smart handling of secondary nodes);~ contrl/command to lock new-reaction arrow & rotation mode to 0;45;90deg etc; snap rotation center to a node
 * Copy and paste between maps
 * Compartment visualization
 * Time-series visualization with sliders. See [#242](https://github.com/zakandrewking/escher/pull/242).
