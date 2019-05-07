@@ -2,14 +2,14 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 
 # Planned features (more or less in order)
 
-* Two-way data binding from Python using [Jupyter Widgets](http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203) and [#275](https://github.com/zakandrewking/escher/pull/275).
+* ~Two-way data binding from Python using [Jupyter Widgets]~(http://ipywidgets.readthedocs.io/en/stable/developer_docs.html). See also [#203](https://github.com/zakandrewking/escher/issues/203) and [#275](https://github.com/zakandrewking/escher/pull/275).
 * Align, distribute, snap to grid, and apply a layout to a selection of nodes (circle, bifurcation, arc with radius)
   * first: ~align vertical; align horizontal (ideally smart handling of secondary nodes);~ contrl/command to lock new-reaction arrow & rotation mode to 0;45;90deg etc; snap rotation center to a node
+* Save workspace
 * Copy and paste between maps
 * Compartment visualization
 * Time-series visualization with sliders. See [#242](https://github.com/zakandrewking/escher/pull/242).
 * API to embed arbitrary SVG on the map next to reactions, chemicals, and genes (#273) Show rectangles to make space during drawing
-* Save workspace
 * Color scale legend for loaded data types
   * should allow for display of units, with Escher-FBA as an initial example
 * Split nodes [#241](https://github.com/zakandrewking/escher/issues/241). Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
