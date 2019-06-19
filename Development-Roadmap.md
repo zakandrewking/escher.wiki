@@ -10,6 +10,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Compartment visualization
 * Time-series visualization with sliders. See [#242](https://github.com/zakandrewking/escher/pull/242).
 * API to embed arbitrary SVG on the map next to reactions, chemicals, and genes (#273) Show rectangles to make space during drawing
+* Node connectivity plot in tooltips
 * Color scale legend for loaded data types
   * should allow for display of units, with Escher-FBA as an initial example
 * Split nodes [#241](https://github.com/zakandrewking/escher/issues/241). Cofactors or nodes with a high degree of connectivity should be separable to improve the visibility/layout. 
