@@ -45,6 +45,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Side-by-side visualization of the same map with two datasets
 * Split arrow and metabolite color/size in half to visualize to datasets on top of each other (e.g. for FVA)
 * Use hidden Voronoi diagrams with hover listeners to decide when to show tooltips
+* Allow Escher to load/save SBML Layout and reader formats (currently done through a Java app which is't optimal)
 
 # 2.0 Planned API changes
 - Shortcuts for scales, and better, smarter default scales
