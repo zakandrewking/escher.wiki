@@ -46,6 +46,7 @@ Lots of ideas have floated into the [issue tracker](https://github.com/zakandrew
 * Split arrow and metabolite color/size in half to visualize to datasets on top of each other (e.g. for FVA)
 * Use hidden Voronoi diagrams with hover listeners to decide when to show tooltips
 * Allow Escher to load/save SBML Layout and render formats (currently done through a Java app which is a problem if one doesn't have java installed)
+* Publish a formal specification document for the json output, currently developers reverse engineer sample outputs from Escher
 
 # 2.0 Planned API changes
 - Shortcuts for scales, and better, smarter default scales
